@@ -1,37 +1,122 @@
-# Jehoshua's Portfolio
+# jehoshua.me
 
-This is my personal portfolio, showcasing projects I’ve built in web development, Java, and Minecraft plugins. Everything here is fully functional and created by me.
+A custom portfolio experience showcasing selected engineering projects, research directions, and experiments across software, artificial cognition, and agent infrastructure.
 
----
-
-## About Me
-
-- **Languages & Frameworks:** Java, JavaScript, TypeScript, Next.js, Tailwind CSS  
-- **Specialty:** Minecraft plugins, web apps, responsive websites  
-- **Focus:** Clean code and functional projects  
+**Live:** [jehoshua.me](https://jehoshua.me)
 
 ---
 
-## Portfolio Highlights
+## Overview
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| **Personal Website** | My portfolio website showing all projects | Next.js, Tailwind CSS |
-| **Minecraft Plugins** | Custom plugins I built for learning and fun | Java, Spigot API |
-| **Web Apps** | Interactive web apps with clean interfaces | JavaScript, HTML, CSS |
-| **Other Projects** | Misc coding experiments and utilities | Java, Python, JS |
+This repository contains the source code for the portfolio website.
+
+The experience combines editorial typography, an electric-blue visual identity, computational graphics, and interaction-driven motion.
+
+Built with a focus on:
+
+- UX-first interaction design
+- Smooth, intentional motion
+- Responsive layouts
+- Performance and accessibility
+- Minimal visual noise
+- Custom visual identity
+
+## Tech stack
+
+| Technology | Purpose |
+|---|---|
+| React | UI |
+| TypeScript | Application logic |
+| Vite | Build tooling |
+| GSAP | Animation orchestration |
+| ScrollTrigger | Scroll-based interactions |
+| Lenis | Smooth scrolling |
+| CSS | Styling and responsive layouts |
+
+## Features
+
+- Custom animated hero experience
+- Computational visual elements
+- Scroll-linked transitions
+- Interactive navigation
+- Responsive layouts
+- Reduced-motion support
+- SEO metadata and structured data
+- Optimized image delivery
+- Production-oriented asset handling
+
+## Getting started
+
+### Requirements
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone <repository-url>
+cd <repository-directory>
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+### Production build
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+## Project structure
+
+```text
+.
+├── public/
+│   ├── assets/
+│   ├── fonts/
+│   ├── favicon/
+│   ├── robots.txt
+│   └── sitemap.xml
+├── src/
+│   ├── components/
+│   ├── sections/
+│   ├── styles/
+│   └── ...
+├── index.html
+├── package.json
+└── vite.config.ts
+```
+
+*Directory names should reflect the actual repository structure.*
+
+## Design principles
+
+- Motion should improve UX, not obstruct it.
+- Typography carries hierarchy.
+- Every visual element needs a reason to exist.
+- Performance is part of the design.
+- Accessibility isn't an optional feature.
+- No unnecessary dependencies.
+
+## Deployment
+
+The project produces a production build in `dist/`.
+
+```bash
+npm run build
+```
+
+Deploy the generated `dist/` directory using your preferred static hosting provider.
 
 ---
-
-## How to Explore
-
-1. Check out my live portfolio: [jehoshua.me](https://jehoshua.me)  
-2. Browse projects in this repo  
-3. Explore the code and see how each project works  
-
----
-
-## Contact
-
-- **Portfolio:** [jehoshua.me](https://jehoshua.me)  
-- **Email:** `inquiries@jehoshua.me` 

@@ -1,73 +1,285 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HTTLZT3RJC"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-HTTLZT3RJC');
-    </script>
-    
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href="https://jehoshua.me/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Jehoshua M is a student software engineer from India building AI applications, Go backends, full stack web applications, and open source software." />
-    <meta name="keywords" content="Jehoshua, Jehoshua M, student developer, full stack developer, React developer, Java developer, AI developer, India" />
-    <meta name="theme-color" content="#efe9f5" />
-    <meta property="og:site_name" content="Jehoshua M" />
-    <meta property="og:type" content="website" />
+    <title>Jehoshua M. | Independent Engineer &amp; Builder</title>
+    <meta
+      name="description"
+      content="Jehoshua M. is an independent engineer building Hermann, a non-neural cognition research project, and Forcefield, a local-first Go agent harness."
+    />
+    <meta
+      name="keywords"
+      content="Jehoshua M., superprime, Hermann, Forcefield, artificial cognition, agent infrastructure, harness engineering, systems engineering, computational efficiency, Go agent harness"
+    />
+    <meta name="author" content="Jehoshua M." />
+    <meta name="application-name" content="Jehoshua M." />
+    <meta name="apple-mobile-web-app-title" content="Jehoshua M." />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta
+      name="googlebot"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+
+    <!-- OpenGraph -->
+    <meta property="og:site_name" content="Jehoshua M." />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Jehoshua" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://jehoshua.me/" />
-    <meta property="og:title" content="Jehoshua M | Software Engineer" />
-    <meta property="og:description" content="Jehoshua M is a student software engineer from India building AI applications, Go backends, full stack web applications, and open source software." />
+    <meta
+      property="og:title"
+      content="Jehoshua M. | Independent Engineer &amp; Builder"
+    />
+    <meta
+      property="og:description"
+      content="Jehoshua M. is an independent engineer building Hermann, a non-neural cognition research project, and Forcefield, a local-first Go agent harness."
+    />
     <meta property="og:image" content="https://jehoshua.me/og-image.png" />
+    <meta property="og:image:secure_url" content="https://jehoshua.me/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:locale" content="en_IN" />
-    <meta name="robots" content="index, follow" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Jehoshua M | Software Engineer" />
-    <meta name="twitter:description" content="Jehoshua M is a student software engineer from India building AI applications, Go backends, full stack web applications, and open source software." />
-    <meta name="twitter:image" content="https://jehoshua.me/og-image.png" />
-    <meta name="twitter:creator" content="@JehoshuaM1" />
-    <title>Jehoshua M | Software Engineer</title>
+    <meta
+      property="og:image:alt"
+      content="Jehoshua M. | Independent Engineer &amp; Builder"
+    />
 
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://jehoshua.me/" />
+    <meta
+      name="twitter:title"
+      content="Jehoshua M. | Independent Engineer &amp; Builder"
+    />
+    <meta
+      name="twitter:description"
+      content="Jehoshua M. is an independent engineer building Hermann, a non-neural cognition research project, and Forcefield, a local-first Go agent harness."
+    />
+    <meta name="twitter:image" content="https://jehoshua.me/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Jehoshua M. | Independent Engineer &amp; Builder"
+    />
+
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://jehoshua.me/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- Identity links -->
+    <link rel="me" href="https://github.com/fabledruns" />
+    <link rel="me" href="https://www.linkedin.com/in/jehoshua-m/" />
+    <link rel="me" href="https://www.youtube.com/@FabledRuns" />
+    <link rel="me" href="https://peerlist.io/jehoshuam" />
+
+    <!-- Preload critical web fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..600&family=Unbounded:wght@400&display=swap"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..600&family=Unbounded:wght@400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org Entity Graph) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://jehoshua.me/#person",
-        "name": "Jehoshua M",
-        "url": "https://jehoshua.me",
-        "jobTitle": "Software Engineer",
-        "description": "Student software engineer from India building AI applications, Go backends, full stack web applications, and open source software.",
-        "nationality": "Indian",
-        "image":"https://jehoshua.me/og-image.png",
-        "sameAs": [
-          "https://github.com/fabledruns",
-          "https://www.linkedin.com/in/jehoshua-m",
-          "https://www.youtube.com/@JehoshuaM",
-          "https://www.instagram.com/jehoshua.m",
-          "https://x.com/JehoshuaM1"
-        ],
-        "mainEntityOfPage": "https://jehoshua.me/",
-        "knowsAbout": [
-          "React",
-          "Go",
-          "Node.js",
-          "Java",
-          "Artificial Intelligence",
-          "DevOps"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://jehoshua.me/#website",
+            "url": "https://jehoshua.me/",
+            "name": "Jehoshua M.",
+            "alternateName": "jehoshua.me",
+            "description": "Jehoshua M. is an independent engineer building Hermann, a non-neural cognition research project, and Forcefield, a local-first Go agent harness.",
+            "inLanguage": "en-US",
+            "author": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "publisher": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "about": {
+              "@id": "https://jehoshua.me/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://jehoshua.me/#profilepage",
+            "url": "https://jehoshua.me/",
+            "name": "Jehoshua M. | Independent Engineer & Builder",
+            "dateModified": "2026-12-28",
+            "isPartOf": {
+              "@id": "https://jehoshua.me/#website"
+            },
+            "about": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "mainEntity": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://jehoshua.me/og-image.png",
+              "width": 1200,
+              "height": 630
+            },
+            "hasPart": [
+              { "@id": "https://hermann.jehoshua.me/#project" },
+              { "@id": "https://github.com/fabledruns/forcefield#software" },
+              { "@id": "https://github.com/superprimehq#org" }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://jehoshua.me/#person",
+            "name": "Jehoshua M.",
+            "alternateName": ["Jehoshua", "FabledRuns"],
+            "url": "https://jehoshua.me/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://jehoshua.me/og-image.png",
+              "width": 1200,
+              "height": 630
+            },
+            "email": "mailto:inquiries@jehoshua.me",
+            "jobTitle": "Independent Engineer & Builder",
+            "description": "Jehoshua M. is an independent engineer building Hermann, a non-neural cognition research project, and Forcefield, a local-first Go agent harness.",
+            "mainEntityOfPage": {
+              "@id": "https://jehoshua.me/#profilepage"
+            },
+            "affiliation": {
+              "@id": "https://github.com/superprimehq#org"
+            },
+            "knowsAbout": [
+              "Artificial Cognition",
+              "Agent Infrastructure",
+              "Harness Engineering",
+              "Systems Engineering",
+              "Computational Efficiency",
+              "Go"
+            ],
+            "sameAs": [
+              "https://github.com/fabledruns",
+              "https://www.linkedin.com/in/jehoshua-m/",
+              "https://www.youtube.com/@FabledRuns",
+              "https://peerlist.io/jehoshuam"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://github.com/superprimehq#org",
+            "name": "superprime",
+            "url": "https://github.com/superprimehq",
+            "logo": "https://jehoshua.me/assets/aistudio/superprime_2c59f3cf.png",
+            "description": "An independent engineering venture exploring software and technical systems, maintained via GitHub.",
+            "founder": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "sameAs": ["https://github.com/superprimehq"]
+          },
+          {
+            "@type": "CreativeWork",
+            "@id": "https://hermann.jehoshua.me/#project",
+            "name": "Hermann",
+            "url": "https://hermann.jehoshua.me",
+            "description": "An experimental, strictly non-neural artificial cognition research project examining computational representations, reasoning, generalization, dynamic systems, and computational efficiency.",
+            "creator": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "author": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "about": [
+              "Artificial Cognition",
+              "Non-Neural Cognition",
+              "Computational Efficiency"
+            ]
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/fabledruns/forcefield#software",
+            "name": "Forcefield",
+            "url": "https://github.com/fabledruns/forcefield",
+            "codeRepository": "https://github.com/fabledruns/forcefield",
+            "programmingLanguage": "Go",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Cross-platform",
+            "description": "A local-first AI agent harness written in Go with explicit control over tool execution, permissions, session persistence, and recovery.",
+            "author": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "creator": {
+              "@id": "https://jehoshua.me/#person"
+            },
+            "about": [
+              "AI Agent Harness",
+              "Agent Infrastructure",
+              "Session Recovery"
+            ]
+          }
         ]
       }
     </script>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <noscript>
+      <main>
+        <h1>Jehoshua M.</h1>
+        <p>
+          Jehoshua M. is an independent engineer building Hermann, a non-neural
+          cognition research project, and Forcefield, a local-first Go agent
+          harness.
+        </p>
+        <section>
+          <h2>Hermann</h2>
+          <p>
+            An experimental, strictly non-neural artificial cognition research
+            project.
+            <a href="https://hermann.jehoshua.me">Open Hermann</a>
+          </p>
+        </section>
+        <section>
+          <h2>Forcefield</h2>
+          <p>
+            A local-first AI agent harness written in Go with explicit control
+            over tool execution, permissions, session persistence, and recovery.
+            <a href="https://github.com/fabledruns/forcefield">View on GitHub</a>
+          </p>
+        </section>
+        <section>
+          <h2>superprime</h2>
+          <p>
+            An independent engineering venture exploring software and technical
+            systems.
+            <a href="https://github.com/superprimehq">superprime GitHub</a>
+          </p>
+        </section>
+        <section>
+          <h2>Links</h2>
+          <ul>
+            <li><a href="https://github.com/fabledruns">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/jehoshua-m/">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/@FabledRuns">YouTube</a></li>
+            <li><a href="https://peerlist.io/jehoshuam">Peerlist</a></li>
+          </ul>
+          <p><a href="mailto:inquiries@jehoshua.me">inquiries@jehoshua.me</a></p>
+        </section>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
