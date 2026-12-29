@@ -19,11 +19,6 @@
       name="robots"
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     />
-    <meta
-      name="googlebot"
-      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-    />
-
     <!-- OpenGraph -->
     <meta property="og:site_name" content="Jehoshua M." />
     <meta property="og:type" content="profile" />
@@ -119,7 +114,7 @@
             "@id": "https://jehoshua.me/#profilepage",
             "url": "https://jehoshua.me/",
             "name": "Jehoshua M. | Artificial Cognition Researcher",
-            "dateModified": "2026-12-29T18:35:51+05:30",
+            "dateModified": "2026-12-29T18:58:17+05:30",
             "isPartOf": {
               "@id": "https://jehoshua.me/#website"
             },
@@ -137,9 +132,11 @@
             },
             "hasPart": [
               { "@id": "https://hermann.jehoshua.me/#project" },
-              { "@id": "https://github.com/fabledruns/forcefield#software" },
-              { "@id": "https://github.com/superprimehq#org" }
+              { "@id": "https://github.com/fabledruns/forcefield#software" }
             ],
+            "mentions": {
+              "@id": "https://github.com/superprimehq#org"
+            },
             "inLanguage": "en-US"
           },
           {
@@ -148,12 +145,6 @@
             "name": "Jehoshua M.",
             "alternateName": ["Jehoshua", "FabledRuns"],
             "url": "https://jehoshua.me/",
-            "image": {
-              "@type": "ImageObject",
-              "url": "https://jehoshua.me/og-image.png",
-              "width": 1200,
-              "height": 630
-            },
             "email": "mailto:inquiries@jehoshua.me",
             "jobTitle": "Artificial Cognition Researcher, Engineer & Founder",
             "description": "Jehoshua M. is an artificial cognition researcher, engineer, and founder of superprime, exploring non-neural computational cognition and agent infrastructure.",
@@ -183,12 +174,11 @@
             "@id": "https://github.com/superprimehq#org",
             "name": "superprime",
             "url": "https://github.com/superprimehq",
-            "logo": "https://jehoshua.me/assets/aistudio/superprime_2c59f3cf.png",
+            "logo": "https://jehoshua.me/assets/media/superprime-520.webp",
             "description": "An independent engineering venture exploring software and technical systems, maintained via GitHub.",
             "founder": {
               "@id": "https://jehoshua.me/#person"
-            },
-            "sameAs": ["https://github.com/superprimehq"]
+            }
           },
           {
             "@type": "CreativeWork",
@@ -197,9 +187,6 @@
             "url": "https://hermann.jehoshua.me",
             "description": "Hermann is my primary artificial cognition research project, exploring computational cognition through an experimental, strictly non-neural approach to representations, reasoning, generalization, dynamic systems, and efficiency.",
             "creator": {
-              "@id": "https://jehoshua.me/#person"
-            },
-            "author": {
               "@id": "https://jehoshua.me/#person"
             },
             "about": [
@@ -215,13 +202,8 @@
             "url": "https://github.com/fabledruns/forcefield",
             "codeRepository": "https://github.com/fabledruns/forcefield",
             "programmingLanguage": "Go",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Cross-platform",
             "description": "A local-first AI agent harness written in Go with explicit control over tool execution, permissions, session persistence, and recovery.",
             "author": {
-              "@id": "https://jehoshua.me/#person"
-            },
-            "creator": {
               "@id": "https://jehoshua.me/#person"
             },
             "about": [
