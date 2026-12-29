@@ -93,8 +93,60 @@ describe('Site typography, SEO, and content integrity', () => {
     const org = byType('Organization');
     const hermann = byType('CreativeWork');
     const forcefield = byType('SoftwareSourceCode');
+    const profilePage = byType('ProfilePage');
 
-    assert.ok(person && website && org && hermann && forcefield);
+    assert.ok(person && website && org && hermann && forcefield && profilePage);
+    const metaContent = (pattern: RegExp) => {
+      const match = html.match(pattern);
+      assert.ok(match, `Missing metadata matching ${pattern}`);
+      return match[1].replaceAll('&amp;', '&');
+    };
+    const description = SITE_META.description;
+    assert.equal(
+      metaContent(/<title>([\s\S]*?)<\/title>/),
+      SITE_META.title,
+    );
+    assert.equal(
+      metaContent(/name="description"\s+content="([^"]+)"/),
+      description,
+    );
+    assert.equal(
+      metaContent(/property="og:title"\s+content="([^"]+)"/),
+      SITE_META.title,
+    );
+    assert.equal(
+      metaContent(/property="og:description"\s+content="([^"]+)"/),
+      description,
+    );
+    assert.equal(
+      metaContent(/name="twitter:title"\s+content="([^"]+)"/),
+      SITE_META.title,
+    );
+    assert.equal(
+      metaContent(/name="twitter:description"\s+content="([^"]+)"/),
+      description,
+    );
+    assert.equal(website.description, description);
+    assert.equal(profilePage.name, SITE_META.title);
+    assert.equal(person.description, description);
+    assert.equal(
+      person.jobTitle,
+      'Artificial Cognition Researcher, Engineer & Founder',
+    );
+    assert.deepEqual(person.knowsAbout, [
+      'Artificial Cognition',
+      'Non-Neural Computation',
+      'Computational Reasoning',
+      'Artificial Intelligence',
+      'Agent Infrastructure',
+      'Systems Engineering',
+    ]);
+    assert.equal(
+      (profilePage.mainEntity as Record<string, string>)['@id'],
+      person['@id'],
+    );
+    assert.equal(hermann.description, HERMANN_CONTENT.summary);
+    assert.equal(hermann.url, HERMANN_CONTENT.url);
     assert.deepEqual(person.sameAs, [
       'https://github.com/fabledruns',
       'https://www.linkedin.com/in/jehoshua-m/',
@@ -107,7 +159,7 @@ describe('Site typography, SEO, and content integrity', () => {
       'https://jehoshua.me/#person',
     );
     assert.equal(
-      (person.worksFor as Record<string, string>)['@id'],
+      (person.affiliation as Record<string, string>)['@id'],
       'https://github.com/superprimehq#org',
     );
 

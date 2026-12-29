@@ -28,20 +28,20 @@ export const SITE_META = {
   domain: 'jehoshua.me',
   siteUrl: 'https://jehoshua.me',
   email: 'inquiries@jehoshua.me',
-  title: 'Jehoshua M. — Founder of superprime & AI Systems',
+  title: 'Jehoshua M. | Artificial Cognition Researcher',
   description:
-    'Jehoshua M. is the independent founder and engineer behind superprime, building Hermann non-neural cognition and the Forcefield Go agent harness.',
-  heroIntro: 'Independent founder & engineer',
+    'Jehoshua M. is an artificial cognition researcher, engineer, and founder of superprime, exploring non-neural computational cognition and agent infrastructure.',
+  heroIntro: 'Artificial Cognition Researcher · Engineer · Founder',
   heroDisplayLineOne: 'JEHOSHUA',
   heroDisplayLineTwo: 'M.',
   heroCaption:
-    'i build software, explore artificial cognition, and work on infrastructure for agents.',
+    'Artificial cognition researcher, engineer, and founder. Usually working on Hermann, building agent infrastructure, or finding another thing to "automate" and waste 10 hours of my time.',
   closingDisplayText: "LET'S TALK.",
 } as const;
 
 export const ABOUT_STATEMENT = {
-  lead: 'I work independently on non-neural artificial cognition, local-first agent harnesses, and computational efficiency. Most of it is slow research. Some of it ships.',
-  note: 'Built from first principles with no hype, no invented metrics, and a bias toward understanding how systems actually behave.',
+  lead: "I work on artificial cognition research through Hermann, exploring strictly non-neural approaches to computation, reasoning, and generalization. I also build agent infrastructure and run superprime, an independent engineering venture.",
+  note: 'My work spans exploratory computational cognition and practical software systems, including local-first agent infrastructure.',
 } as const;
 
 export const CHAPTER_SLABS: ChapterSlab[] = [
@@ -90,9 +90,9 @@ export const HERMANN_CONTENT = {
   displayTitle: 'HERMANN',
   url: 'https://hermann.jehoshua.me',
   summary:
-    'An experimental, strictly non-neural artificial cognition research project examining computational representations, reasoning, generalization, dynamic systems, and computational efficiency.',
+    'Hermann is my primary artificial cognition research project, exploring computational cognition through an experimental, strictly non-neural approach to representations, reasoning, generalization, dynamic systems, and efficiency.',
   disclaimer:
-    'Exploratory research in progress—no AGI claims, no fabricated benchmarks.',
+    'Exploratory research in progress. No AGI claims or fabricated benchmarks.',
   ctaLabel: 'Open Hermann',
 } as const;
 
