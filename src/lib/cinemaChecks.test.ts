@@ -152,6 +152,8 @@ describe('Site typography, SEO, and content integrity', () => {
       'https://www.linkedin.com/in/jehoshua-m/',
       'https://www.youtube.com/@FabledRuns',
       'https://peerlist.io/jehoshuam',
+      'https://www.instagram.com/jehoshua.m/',
+      'https://x.com/JehoshuaM1',
     ]);
     assert.equal(org.name, 'superprime');
     assert.equal(
